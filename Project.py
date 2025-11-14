@@ -46,7 +46,7 @@ In general, the most common symptoms of a brain tumor may include:
     st.image("https://www.hopkinsmedicine.org/-/media/images/health/1_-conditions/brain-tumors/brain-tumor-symptoms-locations.ashx?h=722&w=900&hash=1BF3CBAAFD103E5B8644DE3A1896E7FC")
 
 if selected=="Detection System":
-    st.header("Brain Tumor Detection System")
+    st.header("Brain Tumor Detection System by Usman")
     path = os.listdir('brain_tumor/Training/')
     classes = {'no_tumor':0, 'pituitary_tumor':1}
     st.subheader("Enter your brain mri scan here:")
